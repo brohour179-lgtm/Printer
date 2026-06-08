@@ -1,0 +1,32 @@
+[
+    {
+        "code": "BKK",
+        "name": "Bangkok Branch",
+        "location": "",
+        "remark": ""
+    },
+    {
+        "code": "CNX",
+        "name": "Chiang Mai Branch",
+        "location": "",
+        "remark": ""
+    },
+    {
+        "code": "HKT",
+        "name": "Phuket Branch",
+        "location": "",
+        "remark": ""
+    },
+    {
+        "code": "KOR",
+        "name": "Korat Branch",
+        "location": "",
+        "remark": ""
+    },
+    {
+        "code": "PTE",
+        "name": "Pattaya Branch",
+        "location": "",
+        "remark": ""
+    }
+]

@@ -1,0 +1,338 @@
+{
+  "source": "Font Awesome Free 6.4.0 web package",
+  "generatedAt": "2026-06-04",
+  "count": 66,
+  "icons": [
+    {
+      "usedName": "arrow-left",
+      "canonical": "arrow-left",
+      "style": "solid"
+    },
+    {
+      "usedName": "arrow-right",
+      "canonical": "arrow-right",
+      "style": "solid"
+    },
+    {
+      "usedName": "bars",
+      "canonical": "bars",
+      "style": "solid"
+    },
+    {
+      "usedName": "bell",
+      "canonical": "bell",
+      "style": "solid"
+    },
+    {
+      "usedName": "bolt",
+      "canonical": "bolt",
+      "style": "solid"
+    },
+    {
+      "usedName": "building",
+      "canonical": "building",
+      "style": "solid"
+    },
+    {
+      "usedName": "building-columns",
+      "canonical": "building-columns",
+      "style": "solid"
+    },
+    {
+      "usedName": "calendar",
+      "canonical": "calendar",
+      "style": "solid"
+    },
+    {
+      "usedName": "chart-line",
+      "canonical": "chart-line",
+      "style": "solid"
+    },
+    {
+      "usedName": "check",
+      "canonical": "check",
+      "style": "solid"
+    },
+    {
+      "usedName": "check-circle",
+      "canonical": "circle-check",
+      "style": "solid"
+    },
+    {
+      "usedName": "chevron-down",
+      "canonical": "chevron-down",
+      "style": "solid"
+    },
+    {
+      "usedName": "circle-check",
+      "canonical": "circle-check",
+      "style": "solid"
+    },
+    {
+      "usedName": "clock-rotate-left",
+      "canonical": "clock-rotate-left",
+      "style": "solid"
+    },
+    {
+      "usedName": "cloud-upload-alt",
+      "canonical": "cloud-arrow-up",
+      "style": "solid"
+    },
+    {
+      "usedName": "code",
+      "canonical": "code",
+      "style": "solid"
+    },
+    {
+      "usedName": "cog",
+      "canonical": "gear",
+      "style": "solid"
+    },
+    {
+      "usedName": "cogs",
+      "canonical": "gears",
+      "style": "solid"
+    },
+    {
+      "usedName": "database",
+      "canonical": "database",
+      "style": "solid"
+    },
+    {
+      "usedName": "envelope",
+      "canonical": "envelope",
+      "style": "solid"
+    },
+    {
+      "usedName": "exclamation-circle",
+      "canonical": "circle-exclamation",
+      "style": "solid"
+    },
+    {
+      "usedName": "eye",
+      "canonical": "eye",
+      "style": "solid"
+    },
+    {
+      "usedName": "file",
+      "canonical": "file",
+      "style": "solid"
+    },
+    {
+      "usedName": "file-export",
+      "canonical": "file-export",
+      "style": "solid"
+    },
+    {
+      "usedName": "file-import",
+      "canonical": "file-import",
+      "style": "solid"
+    },
+    {
+      "usedName": "file-lines",
+      "canonical": "file-lines",
+      "style": "solid"
+    },
+    {
+      "usedName": "file-pdf",
+      "canonical": "file-pdf",
+      "style": "solid"
+    },
+    {
+      "usedName": "floppy-disk",
+      "canonical": "floppy-disk",
+      "style": "solid"
+    },
+    {
+      "usedName": "folder-open",
+      "canonical": "folder-open",
+      "style": "solid"
+    },
+    {
+      "usedName": "image",
+      "canonical": "image",
+      "style": "solid"
+    },
+    {
+      "usedName": "images",
+      "canonical": "images",
+      "style": "solid"
+    },
+    {
+      "usedName": "info-circle",
+      "canonical": "circle-info",
+      "style": "solid"
+    },
+    {
+      "usedName": "layer-group",
+      "canonical": "layer-group",
+      "style": "solid"
+    },
+    {
+      "usedName": "layers",
+      "canonical": "layer-group",
+      "style": "solid"
+    },
+    {
+      "usedName": "list",
+      "canonical": "list",
+      "style": "solid"
+    },
+    {
+      "usedName": "lock",
+      "canonical": "lock",
+      "style": "solid"
+    },
+    {
+      "usedName": "pause",
+      "canonical": "pause",
+      "style": "solid"
+    },
+    {
+      "usedName": "pen",
+      "canonical": "pen",
+      "style": "solid"
+    },
+    {
+      "usedName": "plus",
+      "canonical": "plus",
+      "style": "solid"
+    },
+    {
+      "usedName": "print",
+      "canonical": "print",
+      "style": "solid"
+    },
+    {
+      "usedName": "right-from-bracket",
+      "canonical": "right-from-bracket",
+      "style": "solid"
+    },
+    {
+      "usedName": "right-to-bracket",
+      "canonical": "right-to-bracket",
+      "style": "solid"
+    },
+    {
+      "usedName": "rocket",
+      "canonical": "rocket",
+      "style": "solid"
+    },
+    {
+      "usedName": "rotate",
+      "canonical": "rotate",
+      "style": "solid"
+    },
+    {
+      "usedName": "satellite-dish",
+      "canonical": "satellite-dish",
+      "style": "solid"
+    },
+    {
+      "usedName": "save",
+      "canonical": "floppy-disk",
+      "style": "solid"
+    },
+    {
+      "usedName": "search",
+      "canonical": "magnifying-glass",
+      "style": "solid"
+    },
+    {
+      "usedName": "shield-alt",
+      "canonical": "shield-halved",
+      "style": "solid"
+    },
+    {
+      "usedName": "shield-halved",
+      "canonical": "shield-halved",
+      "style": "solid"
+    },
+    {
+      "usedName": "sign-in-alt",
+      "canonical": "right-to-bracket",
+      "style": "solid"
+    },
+    {
+      "usedName": "sign-out-alt",
+      "canonical": "right-from-bracket",
+      "style": "solid"
+    },
+    {
+      "usedName": "star",
+      "canonical": "star",
+      "style": "solid"
+    },
+    {
+      "usedName": "table-columns",
+      "canonical": "table-columns",
+      "style": "solid"
+    },
+    {
+      "usedName": "th-large",
+      "canonical": "table-cells-large",
+      "style": "solid"
+    },
+    {
+      "usedName": "trash",
+      "canonical": "trash",
+      "style": "solid"
+    },
+    {
+      "usedName": "triangle-exclamation",
+      "canonical": "triangle-exclamation",
+      "style": "solid"
+    },
+    {
+      "usedName": "up-right-from-square",
+      "canonical": "up-right-from-square",
+      "style": "solid"
+    },
+    {
+      "usedName": "user",
+      "canonical": "user",
+      "style": "solid"
+    },
+    {
+      "usedName": "user-circle",
+      "canonical": "circle-user",
+      "style": "solid"
+    },
+    {
+      "usedName": "user-gear",
+      "canonical": "user-gear",
+      "style": "solid"
+    },
+    {
+      "usedName": "user-plus",
+      "canonical": "user-plus",
+      "style": "solid"
+    },
+    {
+      "usedName": "user-shield",
+      "canonical": "user-shield",
+      "style": "solid"
+    },
+    {
+      "usedName": "users",
+      "canonical": "users",
+      "style": "solid"
+    },
+    {
+      "usedName": "users-gear",
+      "canonical": "users-gear",
+      "style": "solid"
+    },
+    {
+      "usedName": "warning",
+      "canonical": "triangle-exclamation",
+      "style": "solid"
+    },
+    {
+      "usedName": "xmark",
+      "canonical": "xmark",
+      "style": "solid"
+    }
+  ],
+  "missing": []
+}

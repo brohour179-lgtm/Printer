@@ -1,0 +1,102 @@
+[
+    {
+        "code": "HO-PRN-01",
+        "name": "HO Front Desk",
+        "type": "HO",
+        "branch_code": "HO",
+        "branch_name": "Head Office",
+        "location": "Head Office Reception",
+        "ip": "192.168.10.21",
+        "status": "Online"
+    },
+    {
+        "code": "HO-PRN-02",
+        "name": "HO Accounting",
+        "type": "HO",
+        "branch_code": "HO",
+        "branch_name": "Head Office",
+        "location": "Head Office Accounting",
+        "ip": "192.168.10.22",
+        "status": "Online"
+    },
+    {
+        "code": "HO-PRN-03",
+        "name": "HO Warehouse Label",
+        "type": "HO",
+        "branch_code": "HO",
+        "branch_name": "Head Office",
+        "location": "Head Office Warehouse",
+        "ip": "192.168.10.23",
+        "status": "Maintenance"
+    },
+    {
+        "code": "BR-PRN-01",
+        "name": "Branch Counter",
+        "type": "Branch",
+        "branch_code": "BKK",
+        "branch_name": "Bangkok Branch",
+        "location": "Bangkok Branch Counter",
+        "ip": "192.168.20.34",
+        "status": "Online"
+    },
+    {
+        "code": "BR-PRN-02",
+        "name": "Branch Back Office",
+        "type": "Branch",
+        "branch_code": "BKK",
+        "branch_name": "Bangkok Branch",
+        "location": "Bangkok Branch Back Office",
+        "ip": "192.168.20.32",
+        "status": "Online"
+    },
+    {
+        "code": "BR-PRN-03",
+        "name": "Branch Label Printer",
+        "type": "Branch",
+        "branch_code": "CNX",
+        "branch_name": "Chiang Mai Branch",
+        "location": "Chiang Mai Branch Stock Room",
+        "ip": "192.168.20.33",
+        "status": "Offline"
+    },
+    {
+        "code": "BR-PRN-04",
+        "name": "Phuket Service Printer",
+        "type": "Branch",
+        "branch_code": "HKT",
+        "branch_name": "Phuket Branch",
+        "location": "Phuket Branch Service Desk",
+        "ip": "192.168.30.41",
+        "status": "Online"
+    },
+    {
+        "code": "BR-PRN-05",
+        "name": "Korat Office Printer",
+        "type": "Branch",
+        "branch_code": "KOR",
+        "branch_name": "Korat Branch",
+        "location": "Korat Branch Office",
+        "ip": "192.168.40.51",
+        "status": "Online"
+    },
+    {
+        "code": "BR-PRN-06",
+        "name": "Pattaya Counter Printer",
+        "type": "Branch",
+        "branch_code": "PTE",
+        "branch_name": "Pattaya Branch",
+        "location": "Pattaya Branch Counter",
+        "ip": "192.168.50.61",
+        "status": "Maintenance"
+    },
+    {
+        "code": "BR-PRN-010",
+        "name": "Phuket Service Printer",
+        "type": "Branch",
+        "branch_code": "BKK",
+        "branch_name": "Bangkok Branch",
+        "location": "Phuket Branch Service Desk",
+        "ip": "192.168.30.41",
+        "status": "Online"
+    }
+]
