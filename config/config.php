@@ -41,10 +41,10 @@ function env_bool($key, $default = false) {
 define('DB_HOST', env_value('DB_HOST', 'localhost'));
 define('DB_USER', env_value('DB_USER', 'root'));
 define('DB_PASS', env_value('DB_PASS', ''));
-define('DB_NAME', env_value('DB_NAME', 'mvc_project'));
+define('DB_NAME', env_value('DB_NAME', 'printer'));
 
 // Application Settings
-define('APP_NAME', env_value('APP_NAME', 'PHP MVC App'));
+define('APP_NAME', env_value('APP_NAME', 'Printer'));
 $scheme = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https' : 'http';
 $host = $_SERVER['HTTP_HOST'] ?? 'localhost';
 if (!preg_match('/^[A-Za-z0-9.-]+(?::[0-9]{1,5})?$/', $host)) {

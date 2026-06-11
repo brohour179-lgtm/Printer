@@ -110,3 +110,80 @@ Stack trace:
 
 [08-Jun-2026 02:25:46 UTC] Database Connection Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it.
 
+[08-Jun-2026 15:42:04 UTC] PHP Fatal error:  Uncaught Error: Class "Model" not found in D:\Website\Printer\app\models\AllowedIp.php:3
+Stack trace:
+#0 D:\Website\Printer\app\controllers\AllowedIpController.php(5): require_once()
+#1 D:\Website\Printer\app\controllers\AllowedIpController.php(14): AllowedIpController->ipModel()
+#2 D:\Website\Printer\core\Router.php(108): AllowedIpController->index()
+#3 D:\Website\Printer\core\Router.php(52): Router->executeController('AllowedIpContro...')
+#4 D:\Website\Printer\public\index.php(94): Router->dispatch('/n/CICQMBGHrWS0...', 'GET')
+#5 {main}
+  thrown in D:\Website\Printer\app\models\AllowedIp.php on line 3
+[08-Jun-2026 15:42:05 UTC] PHP Fatal error:  Uncaught Error: Class "Model" not found in D:\Website\Printer\app\models\AllowedIp.php:3
+Stack trace:
+#0 D:\Website\Printer\app\controllers\AllowedIpController.php(5): require_once()
+#1 D:\Website\Printer\app\controllers\AllowedIpController.php(14): AllowedIpController->ipModel()
+#2 D:\Website\Printer\core\Router.php(108): AllowedIpController->index()
+#3 D:\Website\Printer\core\Router.php(52): Router->executeController('AllowedIpContro...')
+#4 D:\Website\Printer\public\index.php(94): Router->dispatch('/n/CICQMBGHrWS0...', 'GET')
+#5 {main}
+  thrown in D:\Website\Printer\app\models\AllowedIp.php on line 3
+[08-Jun-2026 15:42:06 UTC] PHP Fatal error:  Uncaught Error: Class "Model" not found in D:\Website\Printer\app\models\AllowedIp.php:3
+Stack trace:
+#0 D:\Website\Printer\app\controllers\AllowedIpController.php(5): require_once()
+#1 D:\Website\Printer\app\controllers\AllowedIpController.php(14): AllowedIpController->ipModel()
+#2 D:\Website\Printer\core\Router.php(108): AllowedIpController->index()
+#3 D:\Website\Printer\core\Router.php(52): Router->executeController('AllowedIpContro...')
+#4 D:\Website\Printer\public\index.php(94): Router->dispatch('/n/CICQMBGHrWS0...', 'GET')
+#5 {main}
+  thrown in D:\Website\Printer\app\models\AllowedIp.php on line 3
+[08-Jun-2026 15:42:43 UTC] PHP Fatal error:  Uncaught Error: Class "Model" not found in D:\Website\Printer\app\models\AllowedIp.php:3
+Stack trace:
+#0 D:\Website\Printer\app\controllers\AllowedIpController.php(5): require_once()
+#1 D:\Website\Printer\app\controllers\AllowedIpController.php(14): AllowedIpController->ipModel()
+#2 D:\Website\Printer\core\Router.php(108): AllowedIpController->index()
+#3 D:\Website\Printer\core\Router.php(52): Router->executeController('AllowedIpContro...')
+#4 D:\Website\Printer\public\index.php(94): Router->dispatch('/n/CICQMBGHrWS0...', 'GET')
+#5 {main}
+  thrown in D:\Website\Printer\app\models\AllowedIp.php on line 3
+[08-Jun-2026 15:43:10 UTC] PHP Fatal error:  Uncaught Error: Class "Model" not found in D:\Website\Printer\app\models\AllowedIp.php:3
+Stack trace:
+#0 D:\Website\Printer\app\controllers\AllowedIpController.php(5): require_once()
+#1 D:\Website\Printer\app\controllers\AllowedIpController.php(14): AllowedIpController->ipModel()
+#2 D:\Website\Printer\core\Router.php(108): AllowedIpController->index()
+#3 D:\Website\Printer\core\Router.php(52): Router->executeController('AllowedIpContro...')
+#4 D:\Website\Printer\public\index.php(94): Router->dispatch('/n/ZD9HkUI3bm-U...', 'GET')
+#5 {main}
+  thrown in D:\Website\Printer\app\models\AllowedIp.php on line 3
+[08-Jun-2026 15:45:44 UTC] PHP Parse error:  syntax error, unexpected token "else", expecting end of file in D:\Website\Printer\app\views\components\navbar.php on line 141
+[08-Jun-2026 15:45:47 UTC] PHP Parse error:  syntax error, unexpected token "else", expecting end of file in D:\Website\Printer\app\views\components\navbar.php on line 141
+[08-Jun-2026 15:45:50 UTC] PHP Parse error:  syntax error, unexpected token "else", expecting end of file in D:\Website\Printer\app\views\components\navbar.php on line 141
+[08-Jun-2026 15:45:56 UTC] PHP Parse error:  syntax error, unexpected token "else", expecting end of file in D:\Website\Printer\app\views\components\navbar.php on line 141
+[08-Jun-2026 15:46:05 UTC] PHP Fatal error:  Uncaught Error: Class "Model" not found in D:\Website\Printer\app\models\AllowedIp.php:3
+Stack trace:
+#0 D:\Website\Printer\app\controllers\AllowedIpController.php(5): require_once()
+#1 D:\Website\Printer\app\controllers\AllowedIpController.php(14): AllowedIpController->ipModel()
+#2 D:\Website\Printer\core\Router.php(108): AllowedIpController->index()
+#3 D:\Website\Printer\core\Router.php(52): Router->executeController('AllowedIpContro...')
+#4 D:\Website\Printer\public\index.php(94): Router->dispatch('/n/Slam8IIIWgiq...', 'GET')
+#5 {main}
+  thrown in D:\Website\Printer\app\models\AllowedIp.php on line 3
+[08-Jun-2026 15:46:18 UTC] PHP Fatal error:  Uncaught Error: Class "Model" not found in D:\Website\Printer\app\models\AllowedIp.php:3
+Stack trace:
+#0 D:\Website\Printer\app\controllers\AllowedIpController.php(5): require_once()
+#1 D:\Website\Printer\app\controllers\AllowedIpController.php(14): AllowedIpController->ipModel()
+#2 D:\Website\Printer\core\Router.php(108): AllowedIpController->index()
+#3 D:\Website\Printer\core\Router.php(52): Router->executeController('AllowedIpContro...')
+#4 D:\Website\Printer\public\index.php(94): Router->dispatch('/n/Slam8IIIWgiq...', 'GET')
+#5 {main}
+  thrown in D:\Website\Printer\app\models\AllowedIp.php on line 3
+[08-Jun-2026 15:51:23 UTC] PHP Fatal error:  Uncaught Error: Call to a member function execute() on null in D:\Website\Printer\core\Database.php:92
+Stack trace:
+#0 D:\Website\Printer\core\Database.php(111): Database->execute()
+#1 D:\Website\Printer\app\models\AllowedIp.php(17): Database->resultSet()
+#2 D:\Website\Printer\app\controllers\AllowedIpController.php(14): AllowedIp->all()
+#3 D:\Website\Printer\core\Router.php(108): AllowedIpController->index()
+#4 D:\Website\Printer\core\Router.php(52): Router->executeController('AllowedIpContro...')
+#5 D:\Website\Printer\public\index.php(94): Router->dispatch('/n/T43fgy47fLQ6...', 'GET')
+#6 {main}
+  thrown in D:\Website\Printer\core\Database.php on line 92

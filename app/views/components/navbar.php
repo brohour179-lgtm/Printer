@@ -21,6 +21,7 @@
         $isHo = substr($currentPath, -11) === '/printer/ho';
         $isBranch = substr($currentPath, -15) === '/printer/branch';
         $isProfile = substr($currentPath, -8) === '/profile';
+        $isAllowedIp = substr($currentPath, -11) === '/allowed-ip';
         require_once __DIR__ . '/../../models/Branch.php';
         $navBranches = (new Branch())->all();
         $currentBranchLabel = 'All Branches';
@@ -38,9 +39,9 @@
     <div class="mobile-nav-backdrop" data-mobile-nav-close></div>
     <aside class="app-sidebar" data-mobile-nav>
         <a href="<?php echo Security::secureUrl('/dashboard'); ?>" class="sidebar-brand">
-            <span class="sidebar-logo"><i class="fas fa-print"></i></span>
+            <span class="sidebar-logo"><img src="<?php echo APP_URL; ?>/images/printer-logo.svg" alt="" aria-hidden="true"></span>
             <span>
-                <strong>Printer App</strong>
+                <strong><?php echo Security::escapeHTML(APP_NAME); ?></strong>
                 <small><?php echo Security::escapeHTML(BRANCH_NAME); ?></small>
             </span>
             <button type="button" class="mobile-nav-close" data-mobile-nav-close aria-label="Close navigation menu">
@@ -61,14 +62,19 @@
             <a href="<?php echo Security::secureUrl('/monitor'); ?>" class="sidebar-link <?php echo $isMonitor ? 'is-active' : ''; ?>">
                 <i class="fas fa-satellite-dish"></i>
                 <span>Live Monitor</span>
-            </a>
-           <!-- <a href="<?php echo Security::secureUrl('/queue'); ?>" class="sidebar-link <?php echo $isQueue ? 'is-active' : ''; ?>">
+           
+         <!--   <a href="<?php echo Security::secureUrl('/queue'); ?>" class="sidebar-link <?php echo $isQueue ? 'is-active' : ''; ?>">
                 <i class="fas fa-layer-group"></i>
                 <span>Print Queue</span>
-            </a>
-            <a href="<?php echo Security::secureUrl('/reports'); ?>" class="sidebar-link <?php echo $isReports ? 'is-active' : ''; ?>">
+            </a>!-->
+         <!--<a href="<?php echo Security::secureUrl('/allowed-ip'); ?>"
+   class="sidebar-link <?php echo $isAllowedIp ? 'is-active' : ''; ?>">
+    <i class="fas fa-shield-alt"></i>
+    <span>Allowed IP</span>
+</a>
+           <a href="<?php echo Security::secureUrl('/reports'); ?>" class="sidebar-link <?php echo $isReports ? 'is-active' : ''; ?>">
                 <i class="fas fa-chart-line"></i>
-                <span>Reports</span>
+                <span>Permission</span>
             </a>!-->
             <a href="<?php echo Security::secureUrl('/branches'); ?>" class="sidebar-link <?php echo $isBranchesPage ? 'is-active' : ''; ?>">
                 <i class="fas fa-building"></i>
@@ -126,9 +132,9 @@
             <div class="guest-nav-row">
                 <a href="<?php echo APP_URL; ?>/" class="guest-brand">
                     <div class="guest-brand-icon">
-                        <i class="fas fa-print"></i>
+                        <img src="<?php echo APP_URL; ?>/images/printer-logo.svg" alt="" aria-hidden="true">
                     </div>
-                    <span>Printer App</span>
+                    <span><?php echo Security::escapeHTML(APP_NAME); ?></span>
                 </a>
 
                 <a href="<?php echo APP_URL; ?>/login" class="guest-login-link">

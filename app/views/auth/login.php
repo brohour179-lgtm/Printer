@@ -10,7 +10,7 @@
 
         <div class="auth-form-panel">
             <div class="auth-form-heading">
-                <span class="auth-icon"><i class="fas fa-right-to-bracket"></i></span>
+                <span class="auth-icon"><img src="<?php echo APP_URL; ?>/images/printer-logo.svg" alt="" aria-hidden="true"></span>
                 <div>
                     <p>Welcome Back</p>
                     <h1 id="login-title">Sign in to continue</h1>

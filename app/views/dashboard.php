@@ -15,6 +15,7 @@
                     <i class="fas fa-satellite-dish"></i>
                     <span>Live Monitor</span>
                 </a>
+                
             </div>
         </div>
 

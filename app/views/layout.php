@@ -3,8 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <?php
+        $pageTitle = $title ?? APP_NAME;
+        $fullTitle = $pageTitle === APP_NAME ? APP_NAME : $pageTitle . ' | ' . APP_NAME;
+        $metaDescription = $description ?? 'Printer management dashboard for monitoring branches, printer status, and activity.';
+        $logoUrl = APP_URL . '/images/printer-logo.svg';
+        $canonicalUrl = APP_URL . Security::currentInternalPath();
+        $structuredData = [
+            '@context' => 'https://schema.org',
+            '@type' => 'SoftwareApplication',
+            'name' => APP_NAME,
+            'applicationCategory' => 'BusinessApplication',
+            'url' => APP_URL,
+            'logo' => $logoUrl,
+            'description' => $metaDescription,
+        ];
+    ?>
     <meta name="csrf-token" content="<?php echo Security::escapeHTML(Security::generateCSRFToken()); ?>">
-    <title><?php echo $title ?? 'PHP MVC App'; ?></title>
+    <meta name="description" content="<?php echo Security::escapeHTML($metaDescription); ?>">
+    <meta name="theme-color" content="#0067b1">
+    <link rel="canonical" href="<?php echo Security::escapeHTML($canonicalUrl); ?>">
+    <link rel="icon" type="image/svg+xml" href="<?php echo $logoUrl; ?>">
+    <link rel="shortcut icon" type="image/svg+xml" href="<?php echo $logoUrl; ?>">
+    <link rel="apple-touch-icon" href="<?php echo $logoUrl; ?>">
+    <link rel="manifest" href="<?php echo APP_URL; ?>/site.webmanifest">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="<?php echo Security::escapeHTML(APP_NAME); ?>">
+    <meta property="og:title" content="<?php echo Security::escapeHTML($fullTitle); ?>">
+    <meta property="og:description" content="<?php echo Security::escapeHTML($metaDescription); ?>">
+    <meta property="og:url" content="<?php echo Security::escapeHTML($canonicalUrl); ?>">
+    <meta property="og:image" content="<?php echo $logoUrl; ?>">
+    <meta property="og:image:type" content="image/svg+xml">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="<?php echo Security::escapeHTML($fullTitle); ?>">
+    <meta name="twitter:description" content="<?php echo Security::escapeHTML($metaDescription); ?>">
+    <meta name="twitter:image" content="<?php echo $logoUrl; ?>">
+    <script type="application/ld+json"><?php echo json_encode($structuredData, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE); ?></script>
+    <title><?php echo Security::escapeHTML($fullTitle); ?></title>
     <?php
         $appUtilitiesVersion = @filemtime(__DIR__ . '/../../public/css/app-utilities.css') ?: time();
         $styleVersion = @filemtime(__DIR__ . '/../../public/css/style.css') ?: time();

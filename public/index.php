@@ -84,6 +84,9 @@ $router->post('/admin/users', 'AdminController@storeUser');
 $router->post('/admin/users/{id}/role', 'AdminController@updateUser');
 $router->get('/admin/logs', 'AdminController@logsIndex');
 $router->post('/admin/logs/filter', 'AdminController@filterLogs');
-
+$router->get('/allowed-ip', 'AllowedIpController@index');
+$router->post('/allowed-ip/store', 'AllowedIpController@store');
+$router->post('/allowed-ip/toggle/{id}', 'AllowedIpController@toggle');
+$router->post('/allowed-ip/delete/{id}', 'AllowedIpController@destroy');
 // Dispatch request
 $router->dispatch($_SERVER['REQUEST_URI'], $_SERVER['REQUEST_METHOD']);

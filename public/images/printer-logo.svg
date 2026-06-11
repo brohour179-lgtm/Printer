@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Printer Logo</title>
+  <desc id="desc">A modern printer mark with a checked document and blue accent.</desc>
+  <defs>
+    <linearGradient id="bg" x1="82" y1="54" x2="430" y2="458" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00a3e0"/>
+      <stop offset=".55" stop-color="#0067b1"/>
+      <stop offset="1" stop-color="#004681"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="176" y1="72" x2="338" y2="312" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e5f4ff"/>
+    </linearGradient>
+    <filter id="shadow" x="44" y="64" width="424" height="396" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#003a66" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <path d="M158 92h152l58 58v88H158V92z" fill="url(#paper)"/>
+    <path d="M310 92v58h58l-58-58z" fill="#bfe8ff"/>
+    <rect x="118" y="210" width="276" height="164" rx="34" fill="#ffffff"/>
+    <rect x="154" y="250" width="204" height="84" rx="18" fill="#17212b"/>
+    <circle cx="342" cy="244" r="15" fill="#00a3e0"/>
+    <path d="M173 326h166v78c0 15-12 28-28 28H201c-15 0-28-12-28-28v-78z" fill="#e5f4ff"/>
+    <path d="M212 371l30 30 64-72" fill="none" stroke="#0067b1" stroke-linecap="round" stroke-linejoin="round" stroke-width="22"/>
+  </g>
+</svg>

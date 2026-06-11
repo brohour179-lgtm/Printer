@@ -1,0 +1,17 @@
+{
+  "name": "Printer",
+  "short_name": "Printer",
+  "description": "Printer management dashboard.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0067b1",
+  "icons": [
+    {
+      "src": "/images/printer-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
